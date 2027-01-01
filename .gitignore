@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# MLX / HuggingFace / Model weights & caches
+*.safetensors
+*.bin
+*.gguf
+*.npz
+adapters/
+checkpoints/
+models/
+.cache/
+huggingface/
+mlx_cache/
+
+# Generated project outputs
+data/rollouts/*
+!data/rollouts/.gitkeep
+results/*
+!results/.gitkeep
+sandbox/*
+!sandbox/.gitkeep
+
+# Logs & temporary files
+*.log
+*.tmp
+.env

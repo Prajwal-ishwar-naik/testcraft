@@ -1,0 +1,5 @@
+mlx-lm>=0.32.2
+pytest>=9.2.0
+datasets>=5.2.0
+huggingface_hub>=2.9.0
+tqdm>=4.70.2
